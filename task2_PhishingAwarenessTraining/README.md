@@ -2,7 +2,7 @@
 
 A short training presentation on how to spot phishing, understand the tricks scammers use, and stay safe. It includes real-world examples and a quiz.
 
-**Video walkthrough:** [add your LinkedIn post link here]
+**Presentation:** https://lnkd.in/p/dy8JBjrp
 
 ![Phishing Awareness Training title slide](images/title-slide.png)
 
