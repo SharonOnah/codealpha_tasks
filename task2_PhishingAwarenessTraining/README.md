@@ -4,9 +4,12 @@ A short training presentation on how to spot phishing, understand the tricks sca
 
 **Video walkthrough:** [add your LinkedIn post link here]
 
+![Phishing Awareness Training title slide](images/title-slide.png)
+
 ## Files
 
-- `Phishing_Awareness_Training.pptx`: the presentation
+- `Phishing_Awareness_Training.pptx`: the 9-slide presentation
+- `images/title-slide.png`: screenshot of the title slide
 
 ## Topics covered
 
