@@ -2,7 +2,7 @@
 
 A Python program that captures live network packets and shows who is talking to whom: source and destination IP addresses, ports, protocol, packet size and a short preview of the payload.
 
-**Video walkthrough:** [(https://lnkd.in/p/dpTi-Y_C)]
+**Video walkthrough:** https://lnkd.in/p/dpTi-Y_C
 
 ## What it does
 
