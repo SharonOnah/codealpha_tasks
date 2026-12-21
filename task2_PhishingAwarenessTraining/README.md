@@ -2,13 +2,11 @@
 
 A short training presentation on how to spot phishing, understand the tricks scammers use, and stay safe. It includes real-world examples and a quiz.
 
-Built during my Cyber Security Internship at CodeAlpha.
-
 **Video walkthrough:** [add your LinkedIn post link here]
 
 ## Files
 
-- `Phishing_Awareness_Training.pptx`: the 9-slide presentation
+- `Phishing_Awareness_Training.pptx`: the presentation
 
 ## Topics covered
 
