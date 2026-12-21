@@ -2,8 +2,6 @@
 
 A Python program that captures live network packets and shows who is talking to whom: source and destination IP addresses, ports, protocol, packet size and a short preview of the payload.
 
-Built during my Cyber Security Internship at CodeAlpha.
-
 ## What it does
 
 - Captures packets from a network interface using **Scapy**
