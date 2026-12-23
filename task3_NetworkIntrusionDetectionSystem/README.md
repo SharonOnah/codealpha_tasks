@@ -2,7 +2,7 @@
 
 A small intrusion detection setup built with Suricata on Kali Linux. It detects pings and port scans, automatically blocks the attacker, and charts the alerts.
 
-**Video walkthrough:** 
+**Video walkthrough:** https://lnkd.in/p/dZWJkbJh
 
 ## How it works
 
