@@ -1,10 +1,8 @@
-# CodeAlpha Task 4: Network Intrusion Detection System
+# CodeAlpha Task 3: Network Intrusion Detection System
 
 A small intrusion detection setup built with Suricata on Kali Linux. It detects pings and port scans, automatically blocks the attacker, and charts the alerts.
 
-Built during my Cyber Security Internship at CodeAlpha.
-
-**Video walkthrough:** [add your LinkedIn post link here]
+**Video walkthrough:** 
 
 ## How it works
 
